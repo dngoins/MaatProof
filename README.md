@@ -72,6 +72,8 @@ MaatProof could use signed credentials as evidence that a person demonstrated a 
 
 This is a potential extension, not a feature currently implemented in this repository. MaatProof does not currently issue or manage competency badges or validate a credential standard. See [Proof-of-competency.md](Proof-of-competency.md) for the concept, its relationship to Proof-of-Deploy, and design considerations.
 
+Competency specs use `{proposed-name}-{badge-name}-spec.md`: prefix `poc` for human Proof of Competency or `pocap` for AI-agent Proof of Capability, then add a concise, lowercase, kebab-case badge or use-case name. For example, `poc-prompting-foundations-spec.md` and `pocap-ai-agent-deployment-spec.md`. The first draft is [Prompting Foundations](specs/poc-prompting-foundations-spec.md).
+
 ## Research perspective
 
 Modern CI/CD logs tell you what happened. MaatProof aims to prove why a deployment was allowed.

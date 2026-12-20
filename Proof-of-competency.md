@@ -1070,7 +1070,9 @@ That is the intersection of your competency badge initiative, Microsoft's Agent 
 
 ## 7. What we could build first with parallel workstreams
 
+### Spec naming convention
 
+Name each competency spec `{proposed-name}-{badge-name}-spec.md`, using lowercase kebab case. Use `poc` for human Proof of Competency specs and `pocap` for AI-agent Proof of Capability specs, followed by a concise badge or use-case name. Examples: [`poc-prompting-foundations-spec.md`](specs/poc-prompting-foundations-spec.md) and `pocap-ai-agent-deployment-spec.md`.
 
 | Workstream | First 30 days | Days 31–60 | Days 61–90 |
 |---|---|---|---|
