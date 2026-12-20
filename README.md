@@ -66,6 +66,12 @@ The business value is not just "better CI." It is a governance layer for the AI 
 
 MaatProof's practical thesis is that proof-carrying deployment can become the trust boundary between fast AI software creation and responsible enterprise release management.
 
+## Potential use case: Proof of Competency
+
+MaatProof could use signed credentials as evidence that a person demonstrated a required competency or that an agent configuration passed a capability assessment. Deployment policy would specify what evidence is required, and the certificate would record how that evidence supported the decision. A credential would not grant permissions or replace existing deployment checks.
+
+This is a potential extension, not a feature currently implemented in this repository. MaatProof does not currently issue or manage competency badges or validate a credential standard. See [Proof-of-competency.md](Proof-of-competency.md) for the concept, its relationship to Proof-of-Deploy, and design considerations.
+
 ## Research perspective
 
 Modern CI/CD logs tell you what happened. MaatProof aims to prove why a deployment was allowed.
